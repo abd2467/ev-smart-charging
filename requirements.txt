@@ -1,0 +1,10 @@
+pandas
+numpy
+requests
+python-dotenv
+matplotlib
+pulp
+scipy
+jupyter
+streamlit
+# acnportal  # optional simulator; may need Python 3.11 if it fails to install
